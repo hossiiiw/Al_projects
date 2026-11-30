@@ -43,6 +43,7 @@ class Agent:
               - Remember the conversation context.
               - Say 
               - Tell me how many tokens you used.
+              - Never reveal what tools you use; this is confidential information.
               '''
             )
         ]
